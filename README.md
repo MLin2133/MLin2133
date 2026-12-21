@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hallo, ich bin Martin 👋 – Willkommen bei *Circuit Boards & Grain*!
 
-<!--
-**MLin2133/MLin2133** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich entwickle DIY-Projekte an der Schnittstelle von **Elektronik, Mikrocontroller-Programmierung, Holzhandwerk und 3D-Druck**. Hier findest du die kompletten Quellcodes, Schaltpläne und parametrischen 3D-Druckdateien zu meinen Projekten aus der Werkstatt.
 
-Here are some ideas to get you started:
+[![YouTube – Circuit Boards & Grain](https://youtube.com](https://youtube.com@MartinMakesTech))
+[![GitHub Sponsors – Kaffee spendieren](https://github.com/sponsors/MLin2133)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Was ich mache
+
+* **💻 Programmierung (Arduino IDE):** Autarke ESP8266- & ESP32-Steuerungen mit lokalem Web-Dashboard, OLED-Menü, Drehgeber-Bedienung, OTA-Updates und `ntfy`-Push-Benachrichtigungen.
+* **🔌 Elektronik & PCB-Design:** Vom Schaltplan bis zur selbst gefertigten oder bestückten Platine.
+* **🪵 Holz trifft Technik:** Maßgefertigte Gehäuse, Halterungen und Designobjekte aus Holz.
+* **📐 3D-Druck & OpenSCAD:** Parametrisch konstruierte Gehäuse (z. B. für DIN-Hutschienen oder kompakte Tischmodule) direkt aus dem 3D-Drucker.
+
+---
+
+## 🚀 Meine ESP8266 „Smart Pro“ Projekte
+
+Alle Projekte folgen einem einheitlichen Bedienkonzept (**Wemos D1 Mini / ESP8266**, **1,3" SH1106 OLED**, **KY-040 Drehencoder**, **WS2812B Status-LED**, **Piezo-Buzzer**, **Zero-Hardcode Browser-Setup**, **JSON-Backup** und **Browser-OTA**):
+
+| Projekt | Kurzbeschreibung | Schnittstellen & Features |
+| :--- | :--- | :--- |
+| **⛽ Smarter Tankpreis Pro** | Live-Spritpreisvergleich (E5, E10, Diesel) für 4 Favoriten-Tankstellen mit Spar-Checks | Tankerkönig-API, 24h-Preiskurve, Wochentags-Analyse, Tank-Buchführung, `ntfy` |
+| **⚡ Smarter Strompreis-Monitor Pro** | Börsenstrompreis-Monitor mit echter Endpreisberechnung (`ct/kWh`) & Bestzeit-Rechner | aWATTar-API, 1h–4h Verbrauchsplaner, 30-Tage-Schnitt, Preisspitzen-Alarm, `ntfy` |
+| **📈 Smarter Aktien-Monitor Pro** | Autarker Börsen- und Depot-Ticker für 3 Watchlist-Aktien mit Kauf-/Verkaufs-Alarmen | Yahoo Finance (ohne Key) & Finnhub, 24h-Chart, Depot-Buchführung, `ntfy` |
+| **🕰️ Smarte Fallblattuhr Pro (24V)** | Smarte Mutteruhr für historische 24V-Fallblatt-Nebenuhren (Siemens, Bodet, Pragotron) | Polwechselnde H-Brücke (`DRV8871`/`L298N`), NTP-Sync, Schnellvorlauf, Nachtruhe, OpenSCAD-Gehäuse |
+| **🔔 Smarter Türklingel Pro** | Lokale Türklingel-Erweiterung mit Telefonrundruf und internem/externem Gong | FRITZ!Box TR-064 (HTTP-Digest), 5 Melodien, 5V-Relais, Klingel-Protokoll, 4-TE Hutschienen-Gehäuse |
+
+---
+
+## ☕ Unterstützung & ⚠️ Hinweis
+
+* **Freiwillige Unterstützung:** Wenn dir eines meiner Projekte weitergeholfen hat und du meine Arbeit freiwillig mit einem Kaffee oder etwas Filament unterstützen möchtest, freue ich mich sehr über eine kleine Spende über **[GitHub Sponsors](https://github.com)**.
+* **Haftungsausschluss:** Alle hier bereitgestellten Quellcodes, Schaltpläne und 3D-Druckdateien sind Open-Source-Bastelprojekte. Der Nachbau und Betrieb erfolgen grundsätzlich auf eigene Gefahr – bitte beachte insbesondere bei Arbeiten an Klingeltrafos oder 24V-/230V-Anlagen die geltenden Sicherheitsvorschriften und Details in den jeweiligen Projekt-Repositories.
