@@ -23,14 +23,14 @@ Alle Projekte folgen einem einheitlichen Bedienkonzept (**Wemos D1 Mini / ESP826
 | Projekt | Kurzbeschreibung | Schnittstellen & Features |
 | :--- | :--- | :--- |
 | **[⛽ Smarter Tankpreis Pro](https://github.com/MLin2133/Smarter-Tankpreis-Monitor)** | Live-Spritpreisvergleich (E5, E10, Diesel) für 4 Favoriten-Tankstellen mit Spar-Checks | Tankerkönig-API, 24h-Preiskurve, Wochentags-Analyse, Tank-Buchführung, `ntfy` |
-| **[⚡ Smarter Strompreis-Monitor Pro](BASISSmarter-Strompreis-Monitor)** | Börsenstrompreis-Monitor mit echter Endpreisberechnung (`ct/kWh`) & Bestzeit-Rechner | aWATTar-API, 1h–4h Verbrauchsplaner, 30-Tage-Schnitt, Preisspitzen-Alarm, `ntfy` |
-| **[📈 Smarter Aktien-Monitor Pro](BASISSmarter-Aktienkurs-Monitor)** | Autarker Börsen- und Depot-Ticker für 3 Watchlist-Aktien mit Kauf-/Verkaufs-Alarmen | Yahoo Finance (ohne Key) & Finnhub, 24h-Chart, Depot-Buchführung, `ntfy` |
-| **[🕰️ Smarte Fallblattuhr Pro (24V)](BASISSmarte-Fallblattuhr)** | Smarte Mutteruhr für historische 24V-Fallblatt-Nebenuhren (Siemens, Bodet, Pragotron) | Polwechselnde H-Brücke (`DRV8871`/`L298N`), NTP-Sync, Schnellvorlauf, Nachtruhe, OpenSCAD-Gehäuse |
-| **[🔔 Smarter Türklingel Pro](BASISSmarte-Tuerklingel)** | Lokale Türklingel-Erweiterung mit Telefonrundruf und internem/externem Gong | FRITZ!Box TR-064 (HTTP-Digest), 5 Melodien, 5V-Relais, Klingel-Protokoll, 4-TE Hutschienen-Gehäuse |
+| **[⚡ Smarter Strompreis-Monitor Pro](https://github.com/MLin2133/Smarter-Strompreis-Monitor)** | Börsenstrompreis-Monitor mit echter Endpreisberechnung (`ct/kWh`) & Bestzeit-Rechner | aWATTar-API, 1h–4h Verbrauchsplaner, 30-Tage-Schnitt, Preisspitzen-Alarm, `ntfy` |
+| **[📈 Smarter Aktien-Monitor Pro](https://github.com/MLin2133/Smarter-Aktienkurs-Monitor)** | Autarker Börsen- und Depot-Ticker für 3 Watchlist-Aktien mit Kauf-/Verkaufs-Alarmen | Yahoo Finance (ohne Key) & Finnhub, 24h-Chart, Depot-Buchführung, `ntfy` |
+| **[🕰️ Smarte Fallblattuhr Pro (24V)](https://github.com/MLin2133/Smarte-Fallblattuhr)** | Smarte Mutteruhr für historische 24V-Fallblatt-Nebenuhren (Siemens, Bodet, Pragotron) | Polwechselnde H-Brücke (`DRV8871`/`L298N`), NTP-Sync, Schnellvorlauf, Nachtruhe, OpenSCAD-Gehäuse |
+| **[🔔 Smarter Türklingel Pro](https://github.com/MLin2133/Smarte-Tuerklingel)** | Lokale Türklingel-Erweiterung mit Telefonrundruf und internem/externem Gong | FRITZ!Box TR-064 (HTTP-Digest), 5 Melodien, 5V-Relais, Klingel-Protokoll, 4-TE Hutschienen-Gehäuse |
 
 ---
 
 ## ☕ Unterstützung & ⚠️ Hinweis
 
-* **Freiwillige Unterstützung:** Wenn dir eines meiner Projekte weitergeholfen hat und du meine Arbeit freiwillig mit einem Kaffee oder etwas Filament unterstützen möchtest, freue ich mich sehr über eine kleine Spende über **[GitHub Sponsors](https://github.com)**.
+* **Freiwillige Unterstützung:** Wenn dir eines meiner Projekte weitergeholfen hat und du meine Arbeit freiwillig mit einem Kaffee oder etwas Filament unterstützen möchtest, freue ich mich sehr über eine kleine Spende über **[GitHub Sponsors](https://github.com/sponsors/MLin2133)**.
 * **Haftungsausschluss:** Alle hier bereitgestellten Quellcodes, Schaltpläne und 3D-Druckdateien sind Open-Source-Bastelprojekte. Der Nachbau und Betrieb erfolgen grundsätzlich auf eigene Gefahr – bitte beachte insbesondere bei Arbeiten an Klingeltrafos oder 24V-/230V-Anlagen die geltenden Sicherheitsvorschriften und Details in den jeweiligen Projekt-Repositories.
