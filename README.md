@@ -2,8 +2,8 @@
 
 Ich entwickle DIY-Projekte an der Schnittstelle von **Elektronik, Mikrocontroller-Programmierung, Holzhandwerk und 3D-Druck**. Hier findest du die kompletten Quellcodes, Schaltpläne und parametrischen 3D-Druckdateien zu meinen Projekten aus der Werkstatt.
 
-1. [![YouTube – Circuit Boards & Grain](https://img.shields.io/badge/YouTube-Circuit%20Boards%20%26%20Grain-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MartinMakesTech)
-[![GitHub Sponsors – Kaffee spendieren](https://github.com/sponsors/MLin2133)
+[![YouTube – Circuit Boards & Grain](https://img.shields.io/badge/YouTube-Circuit%20Boards%20%26%20Grain-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MartinMakesTech)
+[![GitHub Sponsors – Kaffee spendieren](https://img.shields.io/badge/GitHub%20Sponsors-Kaffee%20spendieren-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://[![GitHub Sponsors – Kaffee spendieren](https://github.com/sponsors/MLin2133)
 
 ---
 
