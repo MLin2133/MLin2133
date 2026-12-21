@@ -22,11 +22,11 @@ Alle Projekte folgen einem einheitlichen Bedienkonzept (**Wemos D1 Mini / ESP826
 
 | Projekt | Kurzbeschreibung | Schnittstellen & Features |
 | :--- | :--- | :--- |
-| **⛽ Smarter Tankpreis Pro** | Live-Spritpreisvergleich (E5, E10, Diesel) für 4 Favoriten-Tankstellen mit Spar-Checks | Tankerkönig-API, 24h-Preiskurve, Wochentags-Analyse, Tank-Buchführung, `ntfy` |
-| **⚡ Smarter Strompreis-Monitor Pro** | Börsenstrompreis-Monitor mit echter Endpreisberechnung (`ct/kWh`) & Bestzeit-Rechner | aWATTar-API, 1h–4h Verbrauchsplaner, 30-Tage-Schnitt, Preisspitzen-Alarm, `ntfy` |
-| **📈 Smarter Aktien-Monitor Pro** | Autarker Börsen- und Depot-Ticker für 3 Watchlist-Aktien mit Kauf-/Verkaufs-Alarmen | Yahoo Finance (ohne Key) & Finnhub, 24h-Chart, Depot-Buchführung, `ntfy` |
-| **🕰️ Smarte Fallblattuhr Pro (24V)** | Smarte Mutteruhr für historische 24V-Fallblatt-Nebenuhren (Siemens, Bodet, Pragotron) | Polwechselnde H-Brücke (`DRV8871`/`L298N`), NTP-Sync, Schnellvorlauf, Nachtruhe, OpenSCAD-Gehäuse |
-| **🔔 Smarter Türklingel Pro** | Lokale Türklingel-Erweiterung mit Telefonrundruf und internem/externem Gong | FRITZ!Box TR-064 (HTTP-Digest), 5 Melodien, 5V-Relais, Klingel-Protokoll, 4-TE Hutschienen-Gehäuse |
+| **[⛽ Smarter Tankpreis Pro](BASISSmarter-Tankpreis-Monitor)** | Live-Spritpreisvergleich (E5, E10, Diesel) für 4 Favoriten-Tankstellen mit Spar-Checks | Tankerkönig-API, 24h-Preiskurve, Wochentags-Analyse, Tank-Buchführung, `ntfy` |
+| **[⚡ Smarter Strompreis-Monitor Pro](BASISSmarter-Strompreis-Monitor)** | Börsenstrompreis-Monitor mit echter Endpreisberechnung (`ct/kWh`) & Bestzeit-Rechner | aWATTar-API, 1h–4h Verbrauchsplaner, 30-Tage-Schnitt, Preisspitzen-Alarm, `ntfy` |
+| **[📈 Smarter Aktien-Monitor Pro](BASISSmarter-Aktienkurs-Monitor)** | Autarker Börsen- und Depot-Ticker für 3 Watchlist-Aktien mit Kauf-/Verkaufs-Alarmen | Yahoo Finance (ohne Key) & Finnhub, 24h-Chart, Depot-Buchführung, `ntfy` |
+| **[🕰️ Smarte Fallblattuhr Pro (24V)](BASISSmarte-Fallblattuhr)** | Smarte Mutteruhr für historische 24V-Fallblatt-Nebenuhren (Siemens, Bodet, Pragotron) | Polwechselnde H-Brücke (`DRV8871`/`L298N`), NTP-Sync, Schnellvorlauf, Nachtruhe, OpenSCAD-Gehäuse |
+| **[🔔 Smarter Türklingel Pro](BASISSmarte-Tuerklingel)** | Lokale Türklingel-Erweiterung mit Telefonrundruf und internem/externem Gong | FRITZ!Box TR-064 (HTTP-Digest), 5 Melodien, 5V-Relais, Klingel-Protokoll, 4-TE Hutschienen-Gehäuse |
 
 ---
 
