@@ -56,7 +56,7 @@ Diese Projekte befinden sich aktuell im Aufbau (Code, Schaltpläne, Holzgehäuse
 | **📡 Smarter Morsecode-Sender & -Empfänger Pro** | ESP8266 / ESP32 Funk- & Trainingsstation | Live-Morse-Decoder (WpM), Text-zu-Morse-Sender (Audio, LED & WLAN), interaktiver Morse-Trainer |
 | **🔊 DIY Echo Dot Gen 3 (Holz-Edition)** | Echtholz-Gehäuse & OpenSCAD-Innenrahmen | Akustisch optimierter Holz-Umbau für den Echo Dot 3 mit passgenauer 3D-Druck-Halterung für Platine, Tasten & LED-Ring |
 | **🌦️ Smarte Wetterstation Pro** | Innen-/Außensensor & Web-Dashboard | BME280-Klimadaten, 24h-Temperatur- & Luftdruckkurve, Taupunkt-/Lüftungstipps, Frostwarnung via `ntfy` |
-| **🌦️ Smarte Wählscheibe Pro** | Übertrager für Tonwahlverfahren & Web-Dashboard | Meldungen und Anrufe via `ntfy` |
+| **☏ Smarte Wählscheibe Pro** | Übertrager für Tonwahlverfahren & Web-Dashboard | Meldungen und Anrufe via `ntfy` |
 
 ---
 
