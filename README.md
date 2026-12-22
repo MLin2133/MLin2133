@@ -41,7 +41,7 @@ Alle meine Projekte sind als **fertige Plug-and-Play-Lösungen** konzipiert – 
 3. Verbinde deinen Wemos D1 Mini (ESP8266) per USB-Kabel mit dem PC.
 4. Klicke oben rechts auf **Connect** und wähle den USB-Port deines Wemos aus.
 5. Setze den Offset auf **`0x0`** (bzw. `0x00000`).
-6. Wähle die fertige **`.bin`-Datei** aus dem jeweiligen Projekt-Repository aus und klicke auf **Program**.
+6. Wähle die fertige **`*.ino.bin`-Datei** aus dem jeweiligen Projekt-Repository aus und klicke auf **Program**.
 
 *(Hinweis: Spätere Firmware-Updates lassen sich anschließend noch einfacher direkt im Web-Dashboard des jeweiligen Geräts unter **Einstellungen → Firmware-Update** kabellos einspielen.)*
 
