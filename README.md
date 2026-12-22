@@ -30,6 +30,19 @@ Alle Projekte folgen einem einheitlichen Bedienkonzept (**Wemos D1 Mini / ESP826
 
 ---
 
+## 🔜 Coming Soon – Aktuell in der Werkstatt
+
+Diese Projekte befinden sich aktuell im Aufbau (Code, Schaltpläne, Holzgehäuse & OpenSCAD-Designs) und folgen demnächst:
+
+| Projekt | Geplante Umsetzung | Geplante Features & Technik |
+| :--- | :--- | :--- |
+| **🐷 Smarte Spardose Pro** | Holzgehäuse & 3D-Druck-Münzschacht | Automatische Münzerkennung, Sparziel-Fortschritt auf OLED & im Web-Dashboard, Einzahlungs-Log, `ntfy`-Push |
+| **📡 Smarter Morsecode-Sender & -Empfänger Pro** | ESP8266 / ESP32 Funk- & Trainingsstation | Live-Morse-Decoder (WpM), Text-zu-Morse-Sender (Audio, LED & WLAN), interaktiver Morse-Trainer |
+| **🔊 DIY Echo Dot Gen 3 (Holz-Edition)** | Echtholz-Gehäuse & OpenSCAD-Innenrahmen | Akustisch optimierter Holz-Umbau für den Echo Dot 3 mit passgenauer 3D-Druck-Halterung für Platine, Tasten & LED-Ring |
+| **🌦️ Smarte Wetterstation Pro** | Innen-/Außensensor & Web-Dashboard | BME280-Klimadaten, 24h-Temperatur- & Luftdruckkurve, Taupunkt-/Lüftungstipps, Frostwarnung via `ntfy` |
+
+---
+
 ## ☕ Unterstützung & ⚠️ Hinweis
 
 * **Freiwillige Unterstützung:** Wenn dir eines meiner Projekte weitergeholfen hat und du meine Arbeit freiwillig mit einem Kaffee oder etwas Filament unterstützen möchtest, freue ich mich sehr über eine kleine Spende über **[GitHub Sponsors](https://github.com/sponsors/MLin2133)**.
