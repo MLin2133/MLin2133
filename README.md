@@ -27,6 +27,7 @@ Alle Projekte folgen einem einheitlichen Bedienkonzept (**Wemos D1 Mini / ESP826
 | **[📈 Smarter Aktien-Monitor Pro](https://github.com/MLin2133/Smarter-Aktienkurs-Monitor)** | Autarker Börsen- und Depot-Ticker für 3 Watchlist-Aktien mit Kauf-/Verkaufs-Alarmen | Yahoo Finance (ohne Key) & Finnhub, 24h-Chart, Depot-Buchführung, `ntfy` |
 | **[🕰️ Smarte Fallblattuhr Pro (12V)](https://github.com/MLin2133/Smarte-Fallblattuhr)** | Smarte Mutteruhr für historische 24V-Fallblatt-Nebenuhren (Siemens, Bodet, Pragotron) | Polwechselnde H-Brücke (`DRV8871`/`L298N`), NTP-Sync, Schnellvorlauf, Nachtruhe, OpenSCAD-Gehäuse |
 | **[🔔 Smarte Türklingel Pro](https://github.com/MLin2133/Smarte-Tuerklingel)** | Lokale Türklingel-Erweiterung mit Telefonrundruf und internem/externem Gong | FRITZ!Box TR-064 (HTTP-Digest), 5 Melodien, 5V-Relais, Klingel-Protokoll, 4-TE Hutschienen-Gehäuse |
+| **[🐷 Smarte Spardose Pro](https://github.com/MLin2133/)Smarte-Spardose)** | Autarke Spardose mit elektronischem Münzprüfer, 3 Spar-Töpfen, Servo-PIN-Schloss & Ultraschall-Füllstand | `CH-926` Münzprüfer, `SG90` Servo, `HC-SR04`, 6-Monats-Chart, Wechselgeld-Rechner, `ntfy` |
 
 ---
 
