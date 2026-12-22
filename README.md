@@ -46,6 +46,21 @@ Alle meine Projekte sind als **fertige Plug-and-Play-Lösungen** konzipiert – 
 *(Hinweis: Spätere Firmware-Updates lassen sich anschließend noch einfacher direkt im Web-Dashboard des jeweiligen Geräts unter **Einstellungen → Firmware-Update** kabellos einspielen.)*
 
 ---
+---
+
+## ⚡ 1-Klick-Installation im Browser (ohne Code-Änderung)
+
+Alle meine Projekte sind als **fertige Plug-and-Play-Lösungen** konzipiert – der Quellcode muss (und soll) für die Nutzung **nicht** verändert werden. Sämtliche Einstellungen (WLAN, API-Keys, Passwörter, Grenzwerte und `ntfy`-Push-Kanäle) werden nach dem Flashen bequem über den Einrichtungs-Assistenten im Browser vorgenommen.
+
+👉 **[Circuit Boards & Grain – Web-Flasher öffnen](FLASHER_URL)**
+
+1. Öffne den Web-Flasher mit **Google Chrome**, **Microsoft Edge** oder **Brave**.
+2. Wähle dein Projekt aus dem Dropdown-Menü und klicke auf **„Firmware jetzt per USB flashen“**.
+3. Wähle den USB-Port deines Wemos D1 Mini aus – fertig!
+
+*(Hinweis: Spätere Firmware-Updates lassen sich anschließend noch einfacher direkt im Web-Dashboard des jeweiligen Geräts unter **Einstellungen → Firmware-Update** kabellos einspielen.)*
+
+---
 
 ## 🔜 Coming Soon – Aktuell in der Werkstatt
 
