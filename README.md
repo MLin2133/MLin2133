@@ -37,7 +37,7 @@ Alle meine Projekte sind als **fertige Plug-and-Play-Lösungen** konzipiert – 
 
 ### Direkt im Browser flashen (ohne Software-Installation)
 1. Öffne einen Chromium-basierten Browser (**Google Chrome**, **Microsoft Edge** oder **Brave**).
-2. Rufe die Seite **[Adafruit ESPTool](https://github.io "Adafruit WebSerial ESPTool")** auf.
+2. Rufe die Seite **[Adafruit ESPTool](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/)** auf.
 3. Verbinde deinen Wemos D1 Mini (ESP8266) per USB-Kabel mit dem PC.
 4. Klicke oben rechts auf **Connect** und wähle den USB-Port deines Wemos aus.
 5. Setze den Offset auf **`0x0`** (bzw. `0x00000`).
