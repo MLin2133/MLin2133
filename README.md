@@ -31,6 +31,22 @@ Alle Projekte folgen einem einheitlichen Bedienkonzept (**Wemos D1 Mini / ESP826
 
 ---
 
+## ⚡ Schnell-Installation ohne Code-Änderung
+
+Alle meine Projekte sind als **fertige Plug-and-Play-Lösungen** konzipiert – der Quellcode muss (und soll) für die Nutzung **nicht** verändert werden. Sämtliche Einstellungen (WLAN, API-Keys, Passwörter, Grenzwerte und `ntfy`-Push-Kanäle) werden nach dem Flashen bequem über den Einrichtungs-Assistenten im Browser vorgenommen.
+
+### Direkt im Browser flashen (ohne Software-Installation)
+1. Öffne einen Chromium-basierten Browser (**Google Chrome**, **Microsoft Edge** oder **Brave**).
+2. Rufe die Seite **[Adafruit ESPTool](https://github.io "Adafruit WebSerial ESPTool")** auf.
+3. Verbinde deinen Wemos D1 Mini (ESP8266) per USB-Kabel mit dem PC.
+4. Klicke oben rechts auf **Connect** und wähle den USB-Port deines Wemos aus.
+5. Setze den Offset auf **`0x0`** (bzw. `0x00000`).
+6. Wähle die fertige **`.bin`-Datei** aus dem jeweiligen Projekt-Repository aus und klicke auf **Program**.
+
+*(Hinweis: Spätere Firmware-Updates lassen sich anschließend noch einfacher direkt im Web-Dashboard des jeweiligen Geräts unter **Einstellungen → Firmware-Update** kabellos einspielen.)*
+
+---
+
 ## 🔜 Coming Soon – Aktuell in der Werkstatt
 
 Diese Projekte befinden sich aktuell im Aufbau (Code, Schaltpläne, Holzgehäuse & OpenSCAD-Designs) und folgen demnächst:
