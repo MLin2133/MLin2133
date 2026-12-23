@@ -2,7 +2,7 @@
 
 Ich entwickle DIY-Projekte an der Schnittstelle von **Elektronik, Mikrocontroller-Programmierung, Holzhandwerk und 3D-Druck**. Hier findest du die kompletten Quellcodes, Schaltpläne und parametrischen 3D-Druckdateien zu meinen Projekten aus der Werkstatt.
 
-[![YouTube](https://img.shields.io/badge/YouTube-Circuit%20Boards%20%26%20Grain-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MartinMakesTech)
+[![YouTube](https://img.shields.io/badge/YouTube-Martin%20Makes%20%26%20Tech-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MartinMakesTech)
 
 [![Instagram](https://img.shields.io/badge/Instagram-%40mlin21332022-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mlin21332022)
 
