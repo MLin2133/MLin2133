@@ -23,6 +23,7 @@ Alle Projekte folgen einem einheitlichen Bedienkonzept (**Wemos D1 Mini / ESP826
 
 | Projekt | Kurzbeschreibung | Schnittstellen & Features |
 | :--- | :--- | :--- |
+| **[⚡ Circuit Boards & Grain – Web-Flasher](https://github.io)** | Browserbasierter 1-Klick-USB-Flasher für alle ESP8266 „Smart Pro“ Projekte | ESP Web Tools (WebSerial), kein Code-Edit nötig, direktes Flashen im Browser (Chrome / Edge / Brave) |
 | **[⛽ Smarter Tankpreis-Monitor Pro](https://github.com/MLin2133/Smarter-Tankpreis-Monitor)** | Live-Spritpreisvergleich (E5, E10, Diesel) für 4 Favoriten-Tankstellen mit Spar-Checks | Tankerkönig-API, 24h-Preiskurve, Wochentags-Analyse, Tank-Buchführung, `ntfy` |
 | **[⚡ Smarter Strompreis-Monitor Pro](https://github.com/MLin2133/Smarter-Strompreis-Monitor)** | Börsenstrompreis-Monitor mit echter Endpreisberechnung (`ct/kWh`) & Bestzeit-Rechner | aWATTar-API, 1h–4h Verbrauchsplaner, 30-Tage-Schnitt, Preisspitzen-Alarm, `ntfy` |
 | **[📈 Smarter Aktien-Monitor Pro](https://github.com/MLin2133/Smarter-Aktienkurs-Monitor)** | Autarker Börsen- und Depot-Ticker für 3 Watchlist-Aktien mit Kauf-/Verkaufs-Alarmen | Yahoo Finance (ohne Key) & Finnhub, 24h-Chart, Depot-Buchführung, `ntfy` |
