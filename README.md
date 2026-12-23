@@ -46,6 +46,19 @@ Alle meine Projekte sind als **fertige Plug-and-Play-Lösungen** konzipiert – 
 
 ---
 
+## 🧪 Beta-Test – Fast fertige Projekte (Early Access)
+
+Hier findest du Projekte, die bereits **funktionsfähig aufgebaut sind und aktiv getestet werden**, sich aber noch in der letzten Feinschliff-Phase befinden:
+
+> **⚠️ Wichtiger Hinweis zu Beta-Projekten:**  
+> Der Code, die Schaltpläne und die 3D-Druckdateien in diesem Bereich sind noch nicht final abgeschlossen und **können noch Fehler, unvollständige Anleitungen oder kleinere Hardware-Anpassungen enthalten**. Der Nachbau und Test erfolgen ausdrücklich auf eigene Gefahr – Feedback, Fehlermeldungen oder Verbesserungsvorschläge über GitHub Issues sind aber jederzeit herzlich willkommen!
+
+| Projekt | Status / Basis | Geplanter Feinschliff & Hinweise |
+| :--- | :--- | :--- |
+| **[☎️ Smartes Wählscheiben-Telefon Pro](https://github.com/MLin2133/Smartes-Waehlscheiben-Telefon)** | ESP8266, DIY-DTMF, Glocke & Anruferkennung | Hardware-Integration & Langzeittest an der FRITZ!Box laufen |
+
+---
+
 ## 🏠 Aus der Werkstatt direkt in den Alltag
 
 Alle hier veröffentlichten Projekte sind keine reinen Schreibtisch-Prototypen, sondern laufen **bei mir selbst täglich im produktiven Einsatz**. Vom morgendlichen Blick auf den Strom- und Tankpreis über die Fallblattuhr an der Wand bis zur smarten Türklingel und Spardose – jedes Gerät wird im Alltag ausgiebig getestet, verfeinert und kontinuierlich weiterentwickelt. Was ich hier teile, ist genau der Stand, auf den ich mich zu Hause selbst verlasse.
@@ -61,7 +74,6 @@ Diese Projekte befinden sich aktuell im Aufbau (Code, Schaltpläne, Holzgehäuse
 | **📡 Smarter Morsecode-Sender & -Empfänger Pro** | ESP8266 / ESP32 Funk- & Trainingsstation | Live-Morse-Decoder (WpM), Text-zu-Morse-Sender (Audio, LED & WLAN), interaktiver Morse-Trainer |
 | **🔊 DIY Echo Dot Gen 3 (Holz-Edition)** | Echtholz-Gehäuse & OpenSCAD-Innenrahmen | Akustisch optimierter Holz-Umbau für den Echo Dot 3 mit passgenauer 3D-Druck-Halterung für Platine, Tasten & LED-Ring |
 | **🌦️ Smarte Wetterstation Pro** | Innen-/Außensensor & Web-Dashboard | BME280-Klimadaten, 24h-Temperatur- & Luftdruckkurve, Taupunkt-/Lüftungstipps, Frostwarnung via `ntfy` |
-| **☎️ Smarte Wählscheibe Pro** | Wählscheiben-Telefon Umbau & ESP8266 | Impulswahl-Decoder, 2-Pin-DTMF (FRITZ!Box), mechanische 22-Hz-Glocke, Wecker, PIN-Kindersicherung, Smart-Home-Kurzwahlen & ntfy |
 | **🔋 DIY Smart Battery Li-Ion Tester** | ATmega328PB, OLED & Digital-Poti | Laden, Entladen (mAh/Wh), Automatik-Analyse mit Effizienz-Score, Innenwiderstand (mΩ), 3,7V-Storage-Modus, NTC-Schutz & Serial/BT-Datenlogger |
 | **🏊 Smarte Pool-Steuerung (Siemens LOGO! 0BA7)** | Siemens, LOGO! 0BA7 + TD & Frequenzumrichter | 0–10V Drehzahlregelung der 3-Phasen-Pumpe per FU (Hand-Poti & Rampe), Solar-Differenzregelung (PT100 Dach & Pool) mit 12V-Motorventil, 0–10V Kesseldrucksensor, Wassermangel-Schutz, Winter- & Spülbetrieb, UVC-Lampe mit Betriebsstundenzähler sowie Poolbeleuchtung |
 
