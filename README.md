@@ -62,7 +62,7 @@ Diese Projekte befinden sich aktuell im Aufbau (Code, Schaltpläne, Holzgehäuse
 | **🌦️ Smarte Wetterstation Pro** | Innen-/Außensensor & Web-Dashboard | BME280-Klimadaten, 24h-Temperatur- & Luftdruckkurve, Taupunkt-/Lüftungstipps, Frostwarnung via `ntfy` |
 | **☎️ Smarte Wählscheibe Pro** | Wählscheiben-Telefon Umbau & ESP8266 | Impulswahl-Decoder, 2-Pin-DTMF (FRITZ!Box), mechanische 22-Hz-Glocke, Wecker, PIN-Kindersicherung, Smart-Home-Kurzwahlen & ntfy |
 | **🔋 DIY Smart Battery Li-Ion Tester** | ATmega328PB, OLED & Digital-Poti | Laden, Entladen (mAh/Wh), Automatik-Analyse mit Effizienz-Score, Innenwiderstand (mΩ), 3,7V-Storage-Modus, NTC-Schutz & Serial/BT-Datenlogger |
-
+| **🏊 Smarte Pool-Steuerung (Siemens LOGO! 0BA7)** | Siemens LOGO! 0BA7 & Frequenzumrichter | Drehzahlsteuerung der 3-Phasen-Pumpe per 1-Phasen-FU, Solar-Heizmatten-Regelung über 2 Temperaturfühler (Garagendach & Zulauf) mit 12V-Motorventil, 2,5-mbar-Kesseldruckschalter, mechanischer Durchflusswächter, UV-Lampe, Chlorschleuse sowie Unterwasser- & Poolumrandungsbeleuchtung |
 ---
 
 ## ☕ Unterstützung & ⚠️ Hinweis
