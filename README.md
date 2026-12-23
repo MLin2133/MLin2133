@@ -5,11 +5,12 @@ Ich entwickle DIY-Projekte an der Schnittstelle von **Elektronik, Mikrocontrolle
 [![YouTube – Circuit Boards & Grain](https://img.shields.io/badge/YouTube-Circuit%20Boards%20%26%20Grain-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MartinMakesTech)
 
 [![GitHub Sponsors – Kaffee spendieren](https://img.shields.io/badge/GitHub%20Sponsors-Kaffee%20spendieren-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/MLin2133)
+
 ---
 
 ## 🛠️ Was ich mache
 
-* **💻 Programmierung & Steuerungstechnik: Autarke ESP8266- & ESP32-Steuerungen (mit lokalem Web-Dashboard, OLED-Menü, Drehgeber, OTA-Updates & ntfy-Push), ATmega-Mikrocontroller sowie Kleinsteuerungen (Siemens LOGO! 0BA7) inklusive Frequenzumrichter-Anbindung.
+* **💻 Programmierung & Steuerungstechnik:** Autarke ESP8266- & ESP32-Steuerungen (mit lokalem Web-Dashboard, OLED-Menü, Drehgeber, OTA-Updates & ntfy-Push), ATmega-Mikrocontroller sowie Kleinsteuerungen (Siemens LOGO! 0BA7) inklusive Frequenzumrichter-Anbindung.
 * **🔌 Elektronik & PCB-Design:** Vom Schaltplan bis zur selbst gefertigten oder bestückten Platine.
 * **🪵 Holz trifft Technik:** Maßgefertigte Gehäuse, Halterungen und Designobjekte aus Holz.
 * **📐 3D-Druck & OpenSCAD:** Parametrisch konstruierte Gehäuse (z. B. für DIN-Hutschienen oder kompakte Tischmodule) direkt aus dem 3D-Drucker.
