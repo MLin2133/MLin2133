@@ -45,6 +45,12 @@ Alle meine Projekte sind als **fertige Plug-and-Play-Lösungen** konzipiert – 
 
 ---
 
+## 🏠 Aus der Werkstatt direkt in den Alltag
+
+Alle hier veröffentlichten Projekte sind keine reinen Schreibtisch-Prototypen, sondern laufen **bei mir selbst täglich im produktiven Einsatz**. Vom morgendlichen Blick auf den Strom- und Tankpreis über die Fallblattuhr an der Wand bis zur smarten Türklingel und Spardose – jedes Gerät wird im Alltag ausgiebig getestet, verfeinert und kontinuierlich weiterentwickelt. Was ich hier teile, ist genau der Stand, auf den ich mich zu Hause selbst verlasse.
+
+---
+
 ## 🔜 Coming Soon – Aktuell in der Werkstatt
 
 Diese Projekte befinden sich aktuell im Aufbau (Code, Schaltpläne, Holzgehäuse & OpenSCAD-Designs) und folgen demnächst:
