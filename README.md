@@ -46,6 +46,12 @@ Alle meine Projekte sind als **fertige Plug-and-Play-Lösungen** konzipiert – 
 
 ---
 
+## 🏠 Aus der Werkstatt direkt in den Alltag
+
+Alle hier veröffentlichten Projekte sind keine reinen Schreibtisch-Prototypen, sondern laufen **bei mir selbst täglich im produktiven Einsatz**. Vom morgendlichen Blick auf den Strom- und Tankpreis über die Fallblattuhr an der Wand bis zur smarten Türklingel und Spardose – jedes Gerät wird im Alltag ausgiebig getestet, verfeinert und kontinuierlich weiterentwickelt. Was ich hier teile, ist genau der Stand, auf den ich mich zu Hause selbst verlasse.
+
+---
+
 ## 🧪 Beta-Test – Fast fertige Projekte (Early Access)
 
 Hier findest du Projekte, die bereits **funktionsfähig aufgebaut sind und aktiv getestet werden**, sich aber noch in der letzten Feinschliff-Phase befinden:
@@ -56,12 +62,6 @@ Hier findest du Projekte, die bereits **funktionsfähig aufgebaut sind und aktiv
 | Projekt | Status / Basis | Geplanter Feinschliff & Hinweise |
 | :--- | :--- | :--- |
 | **[☎️ Smartes Wählscheiben-Telefon Pro](https://github.com/MLin2133/Smartes-Waehlscheiben-Telefon)** | ESP8266, DIY-DTMF, Glocke & Anruferkennung | Hardware-Integration & Langzeittest an der FRITZ!Box laufen |
-
----
-
-## 🏠 Aus der Werkstatt direkt in den Alltag
-
-Alle hier veröffentlichten Projekte sind keine reinen Schreibtisch-Prototypen, sondern laufen **bei mir selbst täglich im produktiven Einsatz**. Vom morgendlichen Blick auf den Strom- und Tankpreis über die Fallblattuhr an der Wand bis zur smarten Türklingel und Spardose – jedes Gerät wird im Alltag ausgiebig getestet, verfeinert und kontinuierlich weiterentwickelt. Was ich hier teile, ist genau der Stand, auf den ich mich zu Hause selbst verlasse.
 
 ---
 
