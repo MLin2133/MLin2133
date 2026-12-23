@@ -63,7 +63,7 @@ Hier findest du Projekte, die bereits **funktionsfähig aufgebaut sind und aktiv
 | Projekt | Status / Basis | Geplanter Feinschliff & Hinweise |
 | :--- | :--- | :--- |
 | **[☎️ Smartes Wählscheiben-Telefon Pro](https://github.com/MLin2133/Smartes-Waehlscheiben-Telefon)** | ESP8266, DIY-DTMF, Glocke & Anruferkennung | Hardware-Integration & Langzeittest an der FRITZ!Box laufen |
-# **[🔋 DIY Smart Battery Li-Ion Tester](https://github.com)** # ATmega328PB, EasyEDA-PCB & OLED # Hardware- & Platinentest laufen (Gerber-Dateien, Kalibrierung & Langzeittest) #
+| **[🔋 DIY Smart Battery Li-Ion Tester](https://github.com)** | ATmega328PB, EasyEDA-PCB & OLED # Hardware- & Platinentest laufen (Gerber-Dateien, Kalibrierung & Langzeittest) |
 
 ---
 
