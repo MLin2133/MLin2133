@@ -9,7 +9,7 @@ Ich entwickle DIY-Projekte an der Schnittstelle von **Elektronik, Mikrocontrolle
 
 ## 🛠️ Was ich mache
 
-* **💻 Programmierung (Arduino IDE):** Autarke ESP8266- & ESP32-Steuerungen mit lokalem Web-Dashboard, OLED-Menü, Drehgeber-Bedienung, OTA-Updates und `ntfy`-Push-Benachrichtigungen.
+* **💻 Programmierung & Steuerungstechnik: Autarke ESP8266- & ESP32-Steuerungen (mit lokalem Web-Dashboard, OLED-Menü, Drehgeber, OTA-Updates & ntfy-Push), ATmega-Mikrocontroller sowie Kleinsteuerungen (Siemens LOGO! 0BA7) inklusive Frequenzumrichter-Anbindung.
 * **🔌 Elektronik & PCB-Design:** Vom Schaltplan bis zur selbst gefertigten oder bestückten Platine.
 * **🪵 Holz trifft Technik:** Maßgefertigte Gehäuse, Halterungen und Designobjekte aus Holz.
 * **📐 3D-Druck & OpenSCAD:** Parametrisch konstruierte Gehäuse (z. B. für DIN-Hutschienen oder kompakte Tischmodule) direkt aus dem 3D-Drucker.
