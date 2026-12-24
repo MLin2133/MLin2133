@@ -4,7 +4,7 @@ Ich entwickle DIY-Projekte an der Schnittstelle von **Elektronik, Mikrocontrolle
 
 [![YouTube](https://img.shields.io/badge/YouTube-@Martin%20Makes%20%26%20Tech-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MartinMakesTech)
 
-[![Instagram](https://img.shields.io/badge/Instagram-%40mlin21332022-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mlin21332022)
+[![Instagram](https://img.shields.io/badge/Instagram-%40martinmakestech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mlin21332022)
 
 [![GitHub Sponsors – Kaffee spendieren](https://img.shields.io/badge/GitHub%20Sponsors-Kaffee%20spendieren-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/MLin2133)
 
