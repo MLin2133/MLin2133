@@ -77,7 +77,7 @@ Diese Projekte befinden sich aktuell im Aufbau (Code, Schaltpläne, Holzgehäuse
 | :--- | :--- | :--- |
 | **📡 Smarter Morsecode-Sender & -Empfänger Pro** | ESP8266 / ESP32 Funk- & Trainingsstation | Live-Morse-Decoder (WpM), Text-zu-Morse-Sender (Audio, LED & WLAN), interaktiver Morse-Trainer |
 | **🔊 DIY Echo Dot Gen 3 (Holz-Edition)** | Echtholz-Gehäuse & OpenSCAD-Innenrahmen | Akustisch optimierter Holz-Umbau für den Echo Dot 3 mit passgenauer 3D-Druck-Halterung für Platine, Tasten & LED-Ring |
-| **🌦️ Smarte Wetterstation Pro(https://github.com/martinmakestech/Smarte-Wetterstation)** | Innen-/Außensensor & Web-Dashboard | BME280-Klimadaten, 24h-Temperatur- & Luftdruckkurve, Taupunkt-/Lüftungstipps, Frostwarnung via `ntfy` |
+| **[🌦️ Smarte Wetterstation Pro](https://github.com/martinmakestech/Smarte-Wetterstation)** | Innen-/Außensensor & Web-Dashboard | BME280-Klimadaten, 24h-Temperatur- & Luftdruckkurve, Taupunkt-/Lüftungstipps, Frostwarnung via `ntfy` |
 | **🏊 Smarte Pool-Steuerung (Siemens LOGO! 0BA7)** | Siemens, LOGO! 0BA7 + TD & Frequenzumrichter | 0–10V Drehzahlregelung der 3-Phasen-Pumpe per FU (Hand-Poti & Rampe), Solar-Differenzregelung (PT100 Dach & Pool) mit 12V-Motorventil, 0–10V Kesseldrucksensor, Wassermangel-Schutz, Winter- & Spülbetrieb, UVC-Lampe mit Betriebsstundenzähler sowie Poolbeleuchtung |
 
 ---
