@@ -64,8 +64,8 @@ Hier findest du Projekte, die bereits **funktionsfähig aufgebaut sind und aktiv
 
 | Projekt | Status / Basis | Geplanter Feinschliff & Hinweise |
 | :--- | :--- | :--- |
-| **[☎️ Smartes Wählscheiben-Telefon Pro](https://github.com/MLin2133/Smartes-Waehlscheiben-Telefon)** | ESP8266, DIY-DTMF, Glocke & Anruferkennung | Hardware-Integration & Langzeittest an der FRITZ!Box laufen |
-| **[🔋 DIY Smart Battery Li-Ion Tester](https://github.com)** | ATmega328PB, EasyEDA-PCB & OLED | Hardware- & Platinentest laufen (Gerber-Dateien, Kalibrierung & Langzeittest) |
+| **[☎️ Smartes Wählscheiben-Telefon Pro](https://github.com/martinmakestech/Smartes-Waehlscheiben-Telefon)** | ESP8266, DIY-DTMF, Glocke & Anruferkennung | Hardware-Integration & Langzeittest an der FRITZ!Box laufen |
+| **[🔋 DIY Smart Battery Li-Ion Tester](https://github.com/martinmakestech/)** | ATmega328PB, EasyEDA-PCB & OLED | Hardware- & Platinentest laufen (Gerber-Dateien, Kalibrierung & Langzeittest) |
 
 ---
 
@@ -84,5 +84,5 @@ Diese Projekte befinden sich aktuell im Aufbau (Code, Schaltpläne, Holzgehäuse
 
 ## ☕ Unterstützung & ⚠️ Hinweis
 
-* **Freiwillige Unterstützung:** Wenn dir eines meiner Projekte weitergeholfen hat und du meine Arbeit freiwillig mit einem Kaffee oder etwas Filament unterstützen möchtest, freue ich mich sehr über eine kleine Spende über **[GitHub Sponsors](https://github.com/sponsors/MLin2133)**.
+* **Freiwillige Unterstützung:** Wenn dir eines meiner Projekte weitergeholfen hat und du meine Arbeit freiwillig mit einem Kaffee oder etwas Filament unterstützen möchtest, freue ich mich sehr über eine kleine Spende über **[GitHub Sponsors](https://github.com/sponsors/martinmakestech)**.
 * **Haftungsausschluss:** Alle hier bereitgestellten Quellcodes, Schaltpläne und 3D-Druckdateien sind Open-Source-Bastelprojekte. Der Nachbau und Betrieb erfolgen grundsätzlich auf eigene Gefahr – bitte beachte insbesondere bei Arbeiten an Klingeltrafos oder 24V-/230V-Anlagen die geltenden Sicherheitsvorschriften und Details in den jeweiligen Projekt-Repositories.
