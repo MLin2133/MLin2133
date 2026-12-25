@@ -6,7 +6,7 @@ Ich entwickle DIY-Projekte an der Schnittstelle von **Elektronik, Mikrocontrolle
 
 [![Instagram](https://img.shields.io/badge/Instagram-%40martinmakestech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/martinmakestech)
 
-[![GitHub Sponsors – Kaffee spendieren](https://img.shields.io/badge/GitHub%20Sponsors-Kaffee%20spendieren-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/MLin2133)
+[![GitHub Sponsors – Kaffee spendieren](https://img.shields.io/badge/GitHub%20Sponsors-Kaffee%20spendieren-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/MartinMakesTech)
 
 ---
 
