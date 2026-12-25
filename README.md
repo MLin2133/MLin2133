@@ -69,6 +69,18 @@ Hier findest du Projekte, die bereits **funktionsfähig aufgebaut sind und aktiv
 
 ---
 
+## 🙌 Community, Fragen & Show & Tell
+
+Du hast eines meiner Projekte nachgebaut, eine eigene Gehäuse-Variante gedruckt oder eine technische Frage zum Aufbau? 
+
+In unserem zentralen **[GitHub Discussions Bereich]([https://github.com ](https://github.com/MartinMakesTech/.github/discussions)"GitHub Discussions – Circuit Boards & Grain")** kannst du dich direkt mit mir und anderen Bastlern austauschen:
+
+* **🙌 Show & Tell:** Zeige Fotos oder kurze Clips deiner fertig gebauten Spardose, Fallblattuhr, deines Wählscheibentelefons oder deines eigenen Setups!
+* **🙏 Q&A (Fragen & Hilfe):** Stelle allgemeine Fragen zu Bauteilen, Netzteilen oder dem 3D-Druck.
+* **🐞 Fehler & 💡 Ideen:** Für konkrete Bugs oder Funktionswünsche nutze bitte direkt den Reiter **Issues** im jeweiligen Projekt-Repository.
+
+---
+
 ## 🔜 Coming Soon – Aktuell in der Werkstatt
 
 Diese Projekte befinden sich aktuell im Aufbau (Code, Schaltpläne, Holzgehäuse & OpenSCAD-Designs) und folgen demnächst:
