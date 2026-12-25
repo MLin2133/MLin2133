@@ -25,13 +25,13 @@ Alle Projekte folgen einem einheitlichen Bedienkonzept (**Wemos D1 Mini / ESP826
 
 | Projekt | Kurzbeschreibung | Schnittstellen & Features |
 | :--- | :--- | :--- |
-| **[⚡ Circuit Boards & Grain – Web-Flasher](https://mlin2133.github.io/Smart-Pro-Flasher/)** | Browserbasierter 1-Klick-USB-Flasher für alle ESP8266 „Smart Pro“ Projekte | ESP Web Tools (WebSerial), kein Code-Edit nötig, direktes Flashen im Browser (Chrome / Edge / Brave) |
-| **[⛽ Smarter Tankpreis-Monitor Pro](https://github.com/MLin2133/Smarter-Tankpreis-Monitor)** | Live-Spritpreisvergleich (E5, E10, Diesel) für 4 Favoriten-Tankstellen mit Spar-Checks | Tankerkönig-API, 24h-Preiskurve, Wochentags-Analyse, Tank-Buchführung, `ntfy` |
-| **[⚡ Smarter Strompreis-Monitor Pro](https://github.com/MLin2133/Smarter-Strompreis-Monitor)** | Börsenstrompreis-Monitor mit echter Endpreisberechnung (`ct/kWh`) & Bestzeit-Rechner | aWATTar-API, 1h–4h Verbrauchsplaner, 30-Tage-Schnitt, Preisspitzen-Alarm, `ntfy` |
-| **[📈 Smarter Aktien-Monitor Pro](https://github.com/MLin2133/Smarter-Aktienkurs-Monitor)** | Autarker Börsen- und Depot-Ticker für 3 Watchlist-Aktien mit Kauf-/Verkaufs-Alarmen | Yahoo Finance (ohne Key) & Finnhub, 24h-Chart, Depot-Buchführung, `ntfy` |
-| **[🕰️ Smarte Fallblattuhr Pro (12V)](https://github.com/MLin2133/Smarte-Fallblattuhr)** | Smarte Mutteruhr für historische 12V-Fallblatt-Nebenuhren (Siemens, Bodet, Pragotron) | Polwechselnde H-Brücke (`DRV8871`/`L298N`), NTP-Sync, Schnellvorlauf, Nachtruhe, OpenSCAD-Gehäuse |
-| **[🔔 Smarte Türklingel Pro](https://github.com/MLin2133/Smarte-Tuerklingel)** | Lokale Türklingel-Erweiterung mit Telefonrundruf und internem/externem Gong | FRITZ!Box TR-064 (HTTP-Digest), 5 Melodien, 5V-Relais, Klingel-Protokoll, 4-TE Hutschienen-Gehäuse |
-| **[🐷 Smarte Spardose Pro](https://github.com/MLin2133/Smarte-Spardose)** | Autarke Spardose mit elektronischem Münzprüfer, 3 Spar-Töpfen, Servo-PIN-Schloss & Ultraschall-Füllstand | `CH-926` Münzprüfer, `SG90` Servo, `HC-SR04`, 6-Monats-Chart, Wechselgeld-Rechner, `ntfy` |
+| **[⚡ Circuit Boards & Grain – Web-Flasher](https://martinmakestech.github.io/Smart-Pro-Flasher/)** | Browserbasierter 1-Klick-USB-Flasher für alle ESP8266 „Smart Pro“ Projekte | ESP Web Tools (WebSerial), kein Code-Edit nötig, direktes Flashen im Browser (Chrome / Edge / Brave) |
+| **[⛽ Smarter Tankpreis-Monitor Pro](https://github.com/martinmakestech/Smarter-Tankpreis-Monitor)** | Live-Spritpreisvergleich (E5, E10, Diesel) für 4 Favoriten-Tankstellen mit Spar-Checks | Tankerkönig-API, 24h-Preiskurve, Wochentags-Analyse, Tank-Buchführung, `ntfy` |
+| **[⚡ Smarter Strompreis-Monitor Pro](https://github.com/martinmakestech/Smarter-Strompreis-Monitor)** | Börsenstrompreis-Monitor mit echter Endpreisberechnung (`ct/kWh`) & Bestzeit-Rechner | aWATTar-API, 1h–4h Verbrauchsplaner, 30-Tage-Schnitt, Preisspitzen-Alarm, `ntfy` |
+| **[📈 Smarter Aktien-Monitor Pro](https://github.com/martinmakestech/Smarter-Aktienkurs-Monitor)** | Autarker Börsen- und Depot-Ticker für 3 Watchlist-Aktien mit Kauf-/Verkaufs-Alarmen | Yahoo Finance (ohne Key) & Finnhub, 24h-Chart, Depot-Buchführung, `ntfy` |
+| **[🕰️ Smarte Fallblattuhr Pro (12V)](https://github.com/martinmakestech/Smarte-Fallblattuhr)** | Smarte Mutteruhr für historische 12V-Fallblatt-Nebenuhren (Siemens, Bodet, Pragotron) | Polwechselnde H-Brücke (`DRV8871`/`L298N`), NTP-Sync, Schnellvorlauf, Nachtruhe, OpenSCAD-Gehäuse |
+| **[🔔 Smarte Türklingel Pro](https://github.com/martinmakestech/Smarte-Tuerklingel)** | Lokale Türklingel-Erweiterung mit Telefonrundruf und internem/externem Gong | FRITZ!Box TR-064 (HTTP-Digest), 5 Melodien, 5V-Relais, Klingel-Protokoll, 4-TE Hutschienen-Gehäuse |
+| **[🐷 Smarte Spardose Pro](https://github.com/martinmakestech/Smarte-Spardose)** | Autarke Spardose mit elektronischem Münzprüfer, 3 Spar-Töpfen, Servo-PIN-Schloss & Ultraschall-Füllstand | `CH-926` Münzprüfer, `SG90` Servo, `HC-SR04`, 6-Monats-Chart, Wechselgeld-Rechner, `ntfy` |
 
 ---
 
@@ -39,7 +39,7 @@ Alle Projekte folgen einem einheitlichen Bedienkonzept (**Wemos D1 Mini / ESP826
 
 Alle meine Projekte sind als **fertige Plug-and-Play-Lösungen** konzipiert – der Quellcode muss (und soll) für die Nutzung **nicht** verändert werden. Sämtliche Einstellungen (WLAN, API-Keys, Passwörter, Grenzwerte und `ntfy`-Push-Kanäle) werden nach dem Flashen bequem über den Einrichtungs-Assistenten im Browser vorgenommen.
 
-👉 **[Circuit Boards & Grain – Web-Flasher öffnen](https://mlin2133.github.io/Smart-Pro-Flasher/)**
+👉 **[Circuit Boards & Grain – Web-Flasher öffnen](https://martinmakestech.github.io/Smart-Pro-Flasher/)**
 
 1. Öffne den Web-Flasher mit **Google Chrome**, **Microsoft Edge** oder **Brave**.
 2. Wähle dein Projekt aus dem Dropdown-Menü und klicke auf **„Firmware jetzt per USB flashen“**.
