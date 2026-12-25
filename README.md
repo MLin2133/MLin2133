@@ -69,18 +69,6 @@ Hier findest du Projekte, die bereits **funktionsfähig aufgebaut sind und aktiv
 
 ---
 
-## 🙌 Community, Fragen & Show & Tell
-
-Du hast eines meiner Projekte nachgebaut, eine eigene Gehäuse-Variante gedruckt oder eine technische Frage zum Aufbau? 
-
-In unserem zentralen **[GitHub Discussions Bereich]([https://github.com ](https://github.com/MartinMakesTech/.github/discussions)"GitHub Discussions – Circuit Boards & Grain")** kannst du dich direkt mit mir und anderen Bastlern austauschen:
-
-* **🙌 Show & Tell:** Zeige Fotos oder kurze Clips deiner fertig gebauten Spardose, Fallblattuhr, deines Wählscheibentelefons oder deines eigenen Setups!
-* **🙏 Q&A (Fragen & Hilfe):** Stelle allgemeine Fragen zu Bauteilen, Netzteilen oder dem 3D-Druck.
-* **🐞 Fehler & 💡 Ideen:** Für konkrete Bugs oder Funktionswünsche nutze bitte direkt den Reiter **Issues** im jeweiligen Projekt-Repository.
-
----
-
 ## 🔜 Coming Soon – Aktuell in der Werkstatt
 
 Diese Projekte befinden sich aktuell im Aufbau (Code, Schaltpläne, Holzgehäuse & OpenSCAD-Designs) und folgen demnächst:
@@ -91,6 +79,18 @@ Diese Projekte befinden sich aktuell im Aufbau (Code, Schaltpläne, Holzgehäuse
 | **🔊 DIY Echo Dot Gen 3 (Holz-Edition)** | Echtholz-Gehäuse & OpenSCAD-Innenrahmen | Akustisch optimierter Holz-Umbau für den Echo Dot 3 mit passgenauer 3D-Druck-Halterung für Platine, Tasten & LED-Ring |
 | **🌦️ Smarte Wetterstation Pro** | Innen-/Außensensor & Web-Dashboard | BME280-Klimadaten, 24h-Temperatur- & Luftdruckkurve, Taupunkt-/Lüftungstipps, Frostwarnung via `ntfy` |
 | **🏊 Smarte Pool-Steuerung (Siemens LOGO! 0BA7)** | Siemens, LOGO! 0BA7 + TD & Frequenzumrichter | 0–10V Drehzahlregelung der 3-Phasen-Pumpe per FU (Hand-Poti & Rampe), Solar-Differenzregelung (PT100 Dach & Pool) mit 12V-Motorventil, 0–10V Kesseldrucksensor, Wassermangel-Schutz, Winter- & Spülbetrieb, UVC-Lampe mit Betriebsstundenzähler sowie Poolbeleuchtung |
+
+---
+
+## 🙌 Community, Fragen & Show & Tell
+
+Du hast eines meiner Projekte nachgebaut, eine eigene Gehäuse-Variante gedruckt oder eine technische Frage zum Aufbau? 
+
+In unserem zentralen **[GitHub Discussions Bereich]([https://github.com ](https://github.com/MartinMakesTech/.github/discussions)"GitHub Discussions – Circuit Boards & Grain")** kannst du dich direkt mit mir und anderen Bastlern austauschen:
+
+* **🙌 Show & Tell:** Zeige Fotos oder kurze Clips deiner fertig gebauten Spardose, Fallblattuhr, deines Wählscheibentelefons oder deines eigenen Setups!
+* **🙏 Q&A (Fragen & Hilfe):** Stelle allgemeine Fragen zu Bauteilen, Netzteilen oder dem 3D-Druck.
+* **🐞 Fehler & 💡 Ideen:** Für konkrete Bugs oder Funktionswünsche nutze bitte direkt den Reiter **Issues** im jeweiligen Projekt-Repository.
 
 ---
 
